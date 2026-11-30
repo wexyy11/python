@@ -1,0 +1,6 @@
+import random
+x = random.randint(-10, 10)
+y = random.randint(-10, 10)
+d = (x ** 2 + y ** 2) ** 0.5
+print("Координаты :", x, y)
+print("Расстояние :", d)
