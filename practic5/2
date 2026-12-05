@@ -1,5 +1,8 @@
-def calculate_imt(w, h):
-    return w / (h **2 )
-weight, height = map(float, input('Введите ваш вес (кг)  рост (м): ').split())
+def calculate_imt(weight_kg, height_m):
+    """Вычисляет индекс массы тела"""
+    return weight_kg / (height_m ** 2)
+
+
+weight, height = map(float, input("Введите ваш вес (кг) и рост (м) через пробел: ").split())
 imt = calculate_imt(weight, height)
-print(f'Ваш индекс массы тела (ИМТ): {imt:.1f}')
+print(f"Ваш индекс массы тела (ИМТ): {imt:.1f}")
