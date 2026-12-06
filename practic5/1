@@ -1,0 +1,14 @@
+TAX = 0.13
+
+
+def add_spaces(num):
+    return f"{num:,.2f}".replace(",", " ")
+
+
+money = float(input("Введите ваш годовой доход (руб.): "))
+tax = money * TAX
+result = money - tax
+
+print(f"Общая сумма дохода: {add_spaces(money)} руб.")
+print(f"Сумма рассчитанного налога: {add_spaces(tax)} руб.")
+print(f"Сумма на руки после вычета налога: {add_spaces(result)} руб.")
