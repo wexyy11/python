@@ -1,0 +1,20 @@
+PRICE = 49.5
+
+
+def calc_fuel(km, fuel_rate):
+    """Считает нужный объем бензина  на поездку """
+    return km * (fuel_rate / 100)
+
+
+def calc_price(liters):
+    """Считает общую стоимость топлива."""
+    return liters * PRICE
+
+
+km, fuel_rate = map(float,input("Введите расстояние (км) и расход топлива  через пробел: ").split())
+
+liters = calc_fuel(km, fuel_rate)
+total = calc_price(liters)
+
+print(f"Необходимый объем бензина: {liters:.2f} л")
+print(f"Стоимость поездки: {total:.2f} руб.")
