@@ -1,0 +1,11 @@
+temp = float(input('Введите температуру тела: '))
+pressure = float(input('Введите верхнее давление: '))
+pulse = float(input('Введите пульс: '))
+if temp <= 0 or pressure <= 0 or pulse <= 0:
+    print('введено нелопустимое значение')
+elif temp < 35 or temp > 38 or pressure < 105 or pressure > 140 or pulse < 55 or pulse > 110:
+    print('Результат: требуется врач')
+elif 36 <= temp <= 37 and 110 <= pressure <= 130 and 60 <= pulse <= 100:
+    print('Результат: нормальное состояние')
+else:
+    print("Результат: Легкое недомогание")
