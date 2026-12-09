@@ -1,0 +1,22 @@
+MIN_CELL = 1
+MAX_CELL = 8
+
+x1 = int(input("Столбец 1-й клетки (1–8): "))
+y1 = int(input("Строка 1-й клетки (1–8): "))
+x2 = int(input("Столбец 2-й клетки (1–8): "))
+y2 = int(input("Строка 2-й клетки (1–8): "))
+
+if (
+    MIN_CELL <= x1 <= MAX_CELL
+    and MIN_CELL <= y1 <= MAX_CELL
+    and MIN_CELL <= x2 <= MAX_CELL
+    and MIN_CELL <= y2 <= MAX_CELL):
+    
+    if x1 == x2 and y1 == y2:
+        print("Ошибка ввода: клетки должны быть различными")
+    elif abs(x1 - x2) == abs(y1 - y2) or x1 == x2 or y1 == y2:
+        print("YES")
+    else:
+        print("NO")
+else:
+    print("Ошибка ввода: координаты должны быть от 1 до 8 ")
