@@ -10,8 +10,8 @@ if (
     MIN_CELL <= x1 <= MAX_CELL
     and MIN_CELL <= y1 <= MAX_CELL
     and MIN_CELL <= x2 <= MAX_CELL
-    and MIN_CELL <= y2 <= MAX_CELL):
-
+    and MIN_CELL <= y2 <= MAX_CELL
+    ):
     if x1 == x2 and y1 == y2:
         print("Ошибка ввода: клетки должны быть разными")
     elif abs(x1 - x2) == abs(y1 - y2) or x1 == x2 or y1 == y2:
