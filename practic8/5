@@ -1,6 +1,7 @@
 count = int(input('Введите кол во числел (n >= 2): '))
 first_max = 0
 second_max = 0
+# находим наибольшее и второе по величине числа
 for i in range(count):
     num = int(input('Введите число: '))
     if num > first_max:
