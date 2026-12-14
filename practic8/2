@@ -1,0 +1,9 @@
+even_num = True
+for i in range(10):
+    numm = int(input('Введите 10 чисел, кадое с новой строки: '))
+    if numm % 2 != 0:
+        even_num = False
+if even_num:
+    print('YES')
+else:
+    print('NO')
