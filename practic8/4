@@ -1,6 +1,7 @@
 population = float(input('Введите кол-во организмов(m): '))
 procent  = float(input('Среднесуточное увеличение в %(p): '))
 days = int(input('Введите кол-во дней для размножения(n): '))
+# выводим размер популяции для каждого дня 
 for i in range(1, days + 1):
     print(f' {i} день. {population}')
     population += population * procent/100
