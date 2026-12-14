@@ -1,7 +1,7 @@
 import random
 
 status_code = input("Введите код статуса заказа (pending, processing, shipped, delivered, cancelled): ")
-
+# Подбираем описание, смайлик и случайное время в зависимости от статуса
 match status_code:
     case "pending":
         status_ru = "В ожидании"
@@ -33,6 +33,7 @@ match status_code:
         description = "Заказ был отменен"
         wait_time = "—"
         advice = "Средства вернутся на карту в течение 3 дней"
+        # Если ввели неизвестный статус - выводим ошибку и список доступных статусов
     case _:
         print(f'❌ Ошибка: Неизвестный статус "{status_code}"')
         print("Доступные статусы: pending, processing, shipped, delivered, cancelled")
