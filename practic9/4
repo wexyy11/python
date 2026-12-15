@@ -1,0 +1,30 @@
+num = int(input('Введите натуральное число: '))
+last_num = num % 10
+count_three = 0
+count_last_num = 0
+count_even = 0
+summ_five = 0
+prod_seven = 0
+count_zero_five = 0
+
+while num > 0:
+    digit = num % 10
+    if digit == 3:
+        count_three += 1
+    if digit == last_num:
+        count_last_num += 1
+    if digit % == 0:
+        count_even += 1
+    if digit > 5:
+        summ_five += digit
+    if digit > 7:
+        prod_seven *= digit
+    if digit == 0 or digit == 5:
+        count_zero_five += 1
+    num //= 10
+print(f'Кол-во цифр 3: {count_three}')
+print(f'Сколько раз встречается последняя цифра: {count_last_num}')
+print(f'{count_even}')
+print(f'{summ_five}')
+print(f'{prod_seven}')
+print(f'{count_zero_five}')
