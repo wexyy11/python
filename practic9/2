@@ -1,0 +1,12 @@
+people = 0
+alex = False
+print('Введите имена участников: ')
+while True:
+    name = input()
+    if name == 'Левон':
+        break
+    if alex:
+        people += 1
+    if name == 'Александра':
+        alex = True
+print(f'между Левоном и Александрой {people}')
