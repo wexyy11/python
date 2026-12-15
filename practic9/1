@@ -1,0 +1,6 @@
+numm = int(input('Введите натуральное число(n): '))
+cur_num = 1
+while cur_num <= numm:
+    if not ((5 <= cur_num <= 9) or (17 <= cur_num <= 37) or (78 <= cur_num <= 87)):
+        print(cur_num)
+    cur_num += 1
