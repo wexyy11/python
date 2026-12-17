@@ -24,7 +24,7 @@ while num > 0:
     num //= 10
 print(f'Кол-во цифр 3: {count_three}')
 print(f'Сколько раз встречается последняя цифра: {count_last_num}')
-print(f'{count_even}')
-print(f'{summ_five}')
-print(f'{prod_seven}')
-print(f'{count_zero_five}')
+print(f'Кол-во четных цифр: {count_even}')
+print(f'Сумма цифр больше 5: {summ_five}')
+print(f'Произведение цифр больше 7: {prod_seven}')
+print(f'Кол-во цифр 0 и 5: {count_zero_five}')
