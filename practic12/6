@@ -1,0 +1,7 @@
+word = input('Введите слово: ')
+word_lis = list(word)
+reverds_lis = word_lis[::-1]
+if word_lis == reverds_lis:
+    print('Это палидром')
+else:
+    print('Это не палидром')
